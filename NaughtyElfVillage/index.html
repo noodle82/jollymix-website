@@ -1,7 +1,16 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><meta name="theme-color" content="#051429"><meta name="description" content="JollyMix — Naughty Elf Village: each child’s own illustrated Christmas adventure. Living fluffy friends, tactile elf gifts, 24 games, riddles and secret missions."><title>JollyMix — Naughty Elf Village | Christmas Advent Calendar</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="play-lab.css"><link rel="stylesheet" href="adventure-v3.css"><link rel="stylesheet" href="elf-club.css"><link rel="stylesheet" href="christmas-card.css"><link rel="stylesheet" href="slick-ui.css"><link rel="stylesheet" href="elf-interiors.css"><link rel="stylesheet" href="secret-village.css"><link rel="stylesheet" href="jollybox.css"><link rel="stylesheet" href="midnight-opening.css">
-<link rel="stylesheet" href="surprise-experience.css"><link rel="stylesheet" href="arcade-refinements.css"><link rel="stylesheet" href="arcade-art.css"><link rel="stylesheet" href="character-nursery.css"><link rel="stylesheet" href="welcome-explainer.css"><link rel="stylesheet" href="golf-courses.css"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="assets/jollybox-icon-192.png"><link rel="apple-touch-icon" href="assets/jollybox-touch-icon.png"><link rel="stylesheet" href="arcade-update.css"><link rel="stylesheet" href="gift-update.css"><link rel="stylesheet" href="review-feedback.css"><link rel="stylesheet" href="companion-play.css"><link rel="stylesheet" href="review-polish.css"><link rel="stylesheet" href="november-polish.css"><link rel="stylesheet" href="elf-theatre.css"><link rel="stylesheet" href="review-corrections.css"></head>
+<link rel="stylesheet" href="surprise-experience.css"><link rel="stylesheet" href="arcade-refinements.css"><link rel="stylesheet" href="arcade-art.css"><link rel="stylesheet" href="character-nursery.css"><link rel="stylesheet" href="welcome-explainer.css"><link rel="stylesheet" href="golf-courses.css"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="assets/jollybox-icon-192.png"><link rel="apple-touch-icon" href="assets/jollybox-touch-icon.png"><link rel="stylesheet" href="arcade-update.css"><link rel="stylesheet" href="gift-update.css"><link rel="stylesheet" href="review-feedback.css"><link rel="stylesheet" href="companion-play.css"><link rel="stylesheet" href="review-polish.css"><link rel="stylesheet" href="november-polish.css"><link rel="stylesheet" href="elf-theatre.css"><link rel="stylesheet" href="review-corrections.css"><style>
+.jb-opening .jv-app-note{position:relative;width:max-content;max-width:100%;margin:10px auto 0;display:flex;align-items:center;gap:5px;padding:0 2px 0 13px;border:1px solid #b99d64a0;border-radius:11px;background:#0b1d36f5;color:#ffedc7;font-size:14px;line-height:1.2;pointer-events:auto}
+.jb-opening .jv-app-note a{display:flex;min-height:44px;align-items:center;color:#ffedc7;font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.jb-opening .jv-app-note button{display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;border-radius:9px;padding:0;background:transparent;color:#ffedc7;font:700 23px/1 Arial,sans-serif;cursor:pointer}
+.jb-opening .jv-app-note :is(a,button):focus-visible{outline:2px solid #90ecdc;outline-offset:-2px}
+@media (max-height:480px) and (orientation:landscape){
+ .jb-opening .jv-app-note{position:absolute;left:10px;top:0;margin:0;max-width:31vw;padding-left:9px;font-size:12px}
+ .jb-opening .jv-app-note a{text-align:left}
+}
+</style></head>
 <body><script>document.body.classList.add('jolly-boot')</script>
 <div class="snowfall" aria-hidden="true"></div>
 <header class="topbar"><a href="#calendar" class="brand"><span class="brand-star">✦</span><span>merry little magic<small>BIG LITTLE CHRISTMAS ADVENTURES</small></span></a><nav aria-label="Main navigation"><button data-view="calendar" class="nav-button active">The magic doors</button><button data-view="toys" class="nav-button">Wonder shelf <span id="toy-count">0</span></button><button data-view="games" class="nav-button">Play club <span id="game-count">0</span></button></nav><button id="sound" class="icon-button" aria-label="Turn sound on" title="Turn sound on">♫<span class="sound-off">×</span></button></header>
@@ -10,6 +19,42 @@
 <dialog id="modal" aria-labelledby="modal-title"><button class="close" aria-label="Close dialog">×</button><div id="modal-content"></div></dialog><div id="toast" role="status"></div>
 <script src="trusted-calendar.js"></script><script src="data.js"></script><script src="play-data.js"></script><script src="baby-assets.js"></script><script src="living-assets.js"></script><script src="app.js"></script><script src="toys-plus.js"></script><script src="games-studio.js"></script><script src="games-plus.js"></script><script src="adventure-v3.js"></script><script src="christmas-village.js"></script><script src="arcade-bonus.js"></script><script src="elf-club.js"></script><script src="christmas-card.js"></script><script src="living-nursery.js"></script><script src="soft-toy-renderer.js"></script><script src="tactile-materials.js"></script><script src="premium-fidgets.js"></script><script src="premium-worlds.js"></script><script src="premium-thumbnails.js"></script><script src="penguin-nest.js"></script><script src="snowball-bowling.js"></script><script src="child-profiles.js"></script><script src="ready-pet-assets.js"></script><script src="nursery-recovery.js"></script><script src="immersive-hideout.js"></script><script src="arcade-preview-assets.js"></script><script src="elf-interiors.js"></script><script src="secret-village.js"></script><script src="midnight-opening.js"></script><script src="jollybox.js"></script>
 <script src="surprise-experience.js"></script><script src="arcade-refinements.js"></script><script src="village-polish.js"></script><script src="arcade-art.js"></script><script src="arcade-scenes.js"></script><script src="arcade-details.js"></script><script src="elf-mirror.js"></script><script src="character-nursery.js"></script><script src="toy-audio.js"></script><script src="candle-world.js"></script><script src="butter-squishy.js"></script><script src="golf-courses.js"></script><script src="welcome-explainer.js"></script><script src="paint-lens.js"></script><script src="premium-gifts-update.js"></script><script src="water-film.js"></script><script src="candle-flame.js"></script><script src="nursery-registration.js"></script><script src="jollybox-songs.js"></script><script src="arcade-progression.js"></script><script src="arcade-action-rounds.js"></script><script src="arcade-puzzle-rounds.js"></script><script src="arcade-levels.js"></script><script src="arcade-finger-games.js"></script><script src="mirror-pull.js"></script><script src="game-touch-guard.js"></script><script src="photo-puzzles.js"></script><script src="penguin-swipe.js"></script><script src="review-feedback.js"></script><script src="three-local.js"></script><script src="three-gift-studio.js"></script><script src="companion-rig.js"></script><script src="companion-portraits.js"></script><script src="companion-body-art.js"></script><script src="companion-play.js"></script><script src="companion-feeding.js"></script><script src="metal-and-music.js"></script><script src="fluid-water.js"></script><script src="candle-breath.js"></script><script src="gingerbread-dance.js"></script><script src="marbling-fluid.js"></script><script src="elf-answer-ball.js"></script><script src="phone-polish.js"></script><script src="november-polish.js"></script><script src="elf-theatre.js"></script><script src="calendar-clock-ui.js"></script><script src="catch-melody.js"></script><script src="review-corrections.js"></script><script src="legal-pages.js"></script><script src="app-review-access.js"></script><script>render();if(location.hash==='#secret')secretPuzzle();addEventListener('hashchange',()=>{if(location.hash==='#secret')secretPuzzle()});</script>
+<template id="jv-app-note-template">
+  <aside class="jv-app-note" aria-label="Naughty Elf Village app">
+    <a href="https://apps.apple.com/gb/app/jollymix-naughty-elf-village/id6835128594">Also free on the App Store</a>
+    <button type="button" aria-label="Dismiss App Store banner">×</button>
+  </aside>
+</template>
+<script>
+(() => {
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent)
+    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (!ios || window.top !== window.self || navigator.standalone
+      || matchMedia('(display-mode: standalone)').matches) return;
+
+  const main = document.getElementById('main');
+  const template = document.getElementById('jv-app-note-template');
+  const observer = new MutationObserver(showWhenReady);
+  let shownThisVisit = false;
+
+  function showWhenReady() {
+    const welcome = main.querySelector('.jb-opening');
+    if (!welcome && shownThisVisit) { observer.disconnect(); return; }
+    const header = welcome?.querySelector('.jb-world-header');
+    if (!header || header.querySelector('.jv-app-note') || Number(welcome.dataset.time) < 3650 || !welcome.dataset.time) return;
+    const banner = template.content.firstElementChild.cloneNode(true);
+    shownThisVisit = true;
+    banner.querySelector('button').addEventListener('click', () => {
+      observer.disconnect();
+      banner.remove();
+      welcome.querySelector('.jb-open-calendar')?.focus({preventScroll:true});
+    });
+    header.append(banner);
+  }
+  observer.observe(main, {subtree:true, childList:true, attributes:true, attributeFilter:['data-time']});
+  showWhenReady();
+})();
+</script>
 </body></html>
 
 
